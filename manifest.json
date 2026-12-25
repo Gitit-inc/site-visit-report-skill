@@ -1,0 +1,87 @@
+{
+  "schema": "quietwork.kit-manifest/1",
+  "product": "QuietWork Site Visit Starter Kit (Free)",
+  "version": "2.0.0",
+  "publisher": "QuietWork",
+  "company": "Gitit, Inc.",
+  "price": {
+    "amount": 0,
+    "currency": "USD"
+  },
+  "inputs": [
+    "site visit notes",
+    "voice memo transcripts",
+    "photo lists or photos"
+  ],
+  "outputs": [
+    "Site Visit Report draft",
+    "Open Items to Confirm list"
+  ],
+  "agent_entry_point": "AGENT_START_HERE.md",
+  "skill": "SKILL.md",
+  "rules": {
+    "source_of_truth": "Only the user's notes, transcripts, photos and answers.",
+    "never_invent": [
+      "measurements",
+      "dates",
+      "names",
+      "addresses",
+      "specs",
+      "photo numbers",
+      "quantities",
+      "owners",
+      "decisions"
+    ],
+    "missing_marker": "[MISSING — CONFIRM]",
+    "optional_missing_marker": "[Not recorded]",
+    "no_judgments": "No engineering, safety, code-compliance, inspection or legal conclusions; route to qualified professional review."
+  },
+  "files": [
+    {
+      "path": "AGENT_START_HERE.md",
+      "role": "agent_entry_point",
+      "audience": "agent",
+      "media_type": "text/markdown",
+      "description": "Read first. Manifest and 30-second execution protocol for AI agents.",
+      "bytes": 2892,
+      "sha256": "fdc6943e2e6c8d06e9dc41843ce7a160e3f14b8ab1544b8ce8e9d6a1dc7cf0f4"
+    },
+    {
+      "path": "SKILL.md",
+      "role": "agent_skill",
+      "audience": "agent",
+      "media_type": "text/markdown",
+      "description": "Portable skill: notes/transcripts/photos -> Site Visit Report draft + Open Items to Confirm list.",
+      "bytes": 4861,
+      "sha256": "64e1e11281bcb871c36e24e7af2442cbbbd949bde62290d9a3d0049ea00625b4"
+    },
+    {
+      "path": "README.md",
+      "role": "human_guide",
+      "audience": "human",
+      "media_type": "text/markdown",
+      "description": "One-screen guide for people.",
+      "bytes": 2770,
+      "sha256": "cab9e292632306e342e0a7333d5b68c18e6a2107dc98790b3f820bc38a880df3"
+    },
+    {
+      "path": "site-visit-report-template.md",
+      "role": "output_template",
+      "audience": "both",
+      "media_type": "text/markdown",
+      "description": "Site Visit Report structure in Markdown; the agent's output format.",
+      "bytes": 4064,
+      "sha256": "b643da6fae8c90bfd572012bde9f4a306b68f4e3e5c7887dfa4759e3ac7fba1b"
+    },
+    {
+      "path": "site-visit-report-template.docx",
+      "role": "output_template",
+      "audience": "human",
+      "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "description": "Editable Word Site Visit Report (US Letter, 7 sections, sign-off block).",
+      "bytes": 42796,
+      "sha256": "7dc5cb4608937fa66516610d2ffa0d85d8182aa47c56db50b9763ab18e6724fb"
+    }
+  ],
+  "file_count": 6
+}
